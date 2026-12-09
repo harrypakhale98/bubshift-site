@@ -61,7 +61,6 @@ li { margin: 0.3rem 0; }
 .hero img { width: 6rem; height: 6rem; border-radius: 22%; box-shadow: 0 8px 20px rgba(9, 47, 50, 0.25); flex: none; }
 .hero h1 { margin: 0; }
 .updated, .small { color: var(--text-2); font-size: 0.95rem; }
-.placeholder { background: var(--surface); border: 1px dashed var(--accent); border-radius: 8px; padding: 0.1rem 0.4rem; font-weight: 600; }
 footer.site { padding-top: 1rem; padding-bottom: 2rem; color: var(--text-2); font-size: 0.95rem; border-top: 1px solid var(--separator); }
 footer.site a { margin-right: 1rem; }
 @media (max-width: 30rem) { .hero { flex-direction: column; align-items: flex-start; } }
