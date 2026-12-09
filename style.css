@@ -1,24 +1,24 @@
 /* BubShift site. Plain CSS, system fonts only, no scripts, no external requests. */
 :root {
-  --bg-top: #d6e8fa;
-  --bg: #e6f1fc;
-  --surface: #ffffff;
-  --separator: #d3e2f1;
-  --text: #132436;
-  --text-2: #475b70;
-  --accent: #2861a3;
+  --bg-top: #d6f0ea;
+  --bg: #d9f3ed;
+  --surface: #edfaf6;
+  --separator: #a9cec5;
+  --text: #092f32;
+  --text-2: #325753;
+  --accent: #00635f;
   --on-accent: #ffffff;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg-top: #12213a;
-    --bg: #0d1625;
-    --surface: #16233a;
-    --separator: #27384f;
-    --text: #eaf2fb;
-    --text-2: #a6b8cc;
-    --accent: #9cc8f2;
-    --on-accent: #0d1625;
+    --bg-top: #143235;
+    --bg: #0c2021;
+    --surface: #163234;
+    --separator: #2c4042;
+    --text: #ecf4f2;
+    --text-2: #9fb7b5;
+    --accent: #55b8af;
+    --on-accent: #0c2021;
   }
 }
 * { box-sizing: border-box; }
@@ -53,12 +53,12 @@ li { margin: 0.3rem 0; }
   border-radius: 24px;
   padding: 1rem 1.25rem;
   margin: 1.25rem 0;
-  box-shadow: 0 6px 18px rgba(40, 97, 163, 0.10);
+  box-shadow: 0 6px 18px rgba(9, 47, 50, 0.10);
 }
 @media (prefers-color-scheme: dark) { .card { box-shadow: none; } }
 .card h2:first-child { margin-top: 0.25rem; }
 .hero { display: flex; align-items: center; gap: 1.25rem; margin: 1.5rem 0 0.5rem; }
-.hero img { width: 6rem; height: 6rem; border-radius: 22%; box-shadow: 0 8px 20px rgba(40, 97, 163, 0.25); flex: none; }
+.hero img { width: 6rem; height: 6rem; border-radius: 22%; box-shadow: 0 8px 20px rgba(9, 47, 50, 0.25); flex: none; }
 .hero h1 { margin: 0; }
 .updated, .small { color: var(--text-2); font-size: 0.95rem; }
 .placeholder { background: var(--surface); border: 1px dashed var(--accent); border-radius: 8px; padding: 0.1rem 0.4rem; font-weight: 600; }
